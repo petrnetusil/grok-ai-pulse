@@ -7,41 +7,70 @@
 <body>
 <pre id="digest">
 AI PULSE X DIGEST
-Generated: 2026-11-30 05:40 Europe/Prague (2026-11-30T04:40:00Z)
-Window: 2026-11-29 06:00 → 2026-11-30 05:40 Europe/Prague
-Items: 2 (+ 1 radar)
-Top buzz today: Mistral Managed Agents public preview for production durability; NVIDIA Nemotron-Labs-VisualCreation open image framework; NVIDIA GTC DC teaser
+Generated: 2026-12-01 05:40 Europe/Prague (2026-12-01T04:40:00Z)
+Window: 2026-11-30 06:00 → 2026-12-01 05:40 Europe/Prague
+Items: 6 (+ 0 radar)
+Top buzz today: Anthropic lattice cryptography papers on post-quantum standards; OpenAI principles limiting superintelligence; Mistral Clipstral multimodal embeddings
 
 == MAIN ==
 
-1. https://x.com/MistralAI/status/2126964391413252367
-Category: enterprise
-Subject: Mistral AI / Managed Agents
-Quote: nobody: your agent in prod at 3am: crashes silently. Managed Agents are built for that part. ... Now in public preview.
-Summary: Mistral AI highlighted Managed Agents in public preview, with Agents SDK for building durable agents that survive crashes, including demo of Mistral Large 4 against a security flaw. Supports self-hosted or Mistral-managed deployment.
-Primary link: https://docs.mistral.ai/studio/agents
-Engagement: likes 476, reposts 36, views 35943
-Also discussed by: @NamAniket — https://x.com/NamAniket/status/2126972793288093759 — 2/89 — wants heartbeat timeout; @mandorlarian — https://x.com/mandorlarian/status/2126968833298628774 — 2/195 — praises model
+1. https://x.com/AnthropicAI/status/2127538548119339339
+Category: security
+Subject: Anthropic / lattice cryptography papers
+Quote: Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers.
+Summary: Anthropic published four theoretical papers on lattice problems and cryptography, discovered using unreleased Claude models, with Lean 4 formalizations. A quantum algorithm is asymptotically faster on structured lattices underlying ML-KEM and ML-DSA for large parameters but impractical for real-world key sizes; no practical threat today. Lowers long-term confidence in structured lattices; raises confidence in unstructured. Shared with CIRG and US government.
+Primary link: https://github.com/anthropics/formal-math/tree/main/lattices
+Engagement: likes 27803, reposts 4667, views 3782257
+Also discussed by: @ChrisPeikert — https://x.com/ChrisPeikert/status/2127543075463434600 — 103/7389 — asymptotic vs concrete gap; @sf_hodl — https://x.com/sf_hodl/status/2127549403296866353 — 2432/119719 — criticizes focus
 
-2. https://x.com/NVIDIAAI/status/2127086633287840172
-Category: research
-Subject: NVIDIA / Nemotron-Labs-VisualCreation
-Quote: Visual creation has joined the Nemotron family! Nemotron-Labs-VisualCreation pairs a new image model with an agent that uses visual tokens and code to create images and editable visual artifacts.
-Summary: NVIDIA AI announced Nemotron-Labs-VisualCreation framework with Pixel as Code, releasing Nemotron-Labs-Image-30B-A3B weights on Hugging Face for non-commercial research. Agentic system for images, webpages, slides, charts.
-Primary link: https://arxiv.org/abs/2611.31358
-Engagement: likes 582, reposts 64, views 32548
-Also discussed by: @NVIDIAAI — https://x.com/NVIDIAAI/status/2127087632585036225 — 25/3900 — Hugging Face link; @DidoofficialM — https://x.com/DidoofficialM/status/2127087266216726557 — 1/122 — notes layers
+2. https://x.com/OpenAI/status/2127474840118702200
+Category: regulation
+Subject: OpenAI / superintelligence principles
+Quote: People must remain in control of the future. We believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.
+Summary: OpenAI published principles proposing evolving limits on superintelligence capability relative to humans and requirements to demonstrate safeguards before crossing successive thresholds. Uses perplexity as a measure. States preference never to build superintelligence that surrenders human control.
+Primary link: https://openai.com/index/people-must-remain-in-control-of-the-future/
+Engagement: likes 4227, reposts 434, views 1019584
+Also discussed by: none found (searched: OpenAI principles superintelligence)
+
+3. https://x.com/MistralAI/status/2127405079850271079
+Category: launch
+Subject: Mistral AI / Clipstral Multimodal Embed
+Quote: Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and multilingual text into one shared space.
+Summary: Mistral released Clipstral, a 1.24B open-weight multimodal embedding model (Apache 2.0) for native-resolution images, videos, and long multilingual text. Leads open models up to 4B on image/video retrieval and classification benchmarks. Runs on single H100/H200. Weights and tech report available.
+Primary link: https://mistral.ai/news/mistral-multimodal-embed/
+Engagement: likes 2297, reposts 243, views 140327
+Also discussed by: @AbhirajDamodar1 — https://x.com/AbhirajDamodar1/status/2127622561311936587 — 0/3 — plans to test for retrieval
+
+4. https://x.com/OpenAIDevs/status/2127535412822659537
+Category: enterprise
+Subject: OpenAI / Codex Cloud
+Quote: Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH.
+Summary: OpenAI Developers announced Codex Cloud environments now support browser and desktop use for building/testing features and reproducing bugs. Available to Plus/Pro/Business; includes SSH, private previews, GitHub/GitLab support, and other updates since DevDay.
+Primary link: https://learn.chatgpt.com/docs/environments/cloud-environments
+Engagement: likes 1887, reposts 123, views 181376
+Also discussed by: @WuKongBuilds — https://x.com/WuKongBuilds/status/2127623786446946798 — 0/1 — notes practical testing caveats
+
+5. https://x.com/_mohansolo/status/2127598572006744189
+Category: enterprise
+Subject: Google DeepMind / Antigravity ToS
+Quote: Hey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses.
+Summary: Google DeepMind Antigravity lead updated Terms of Service to clarify acceptable use, allow calling AGY harness from other harnesses, and limit violation impact to AGY access only with appeal path. No broader Google account impact. Sundar Pichai amplified the clarification.
+Primary link: https://antigravity.google/terms/
+Engagement: likes 5670, reposts 520, views 421162
+Also discussed by: @sundarpichai — https://x.com/sundarpichai/status/2127606738878874103 — 2814/128051 — thanks team for clarification; @OfficialLoganK — https://x.com/OfficialLoganK/status/2127604732281970878 — 612/24475 — glad for clarity
+
+6. https://x.com/NVIDIAAI/status/2127448790567211253
+Category: enterprise
+Subject: NVIDIA / Nemotron 3.5 Super VL
+Quote: Got a browser task you’d like your agent to handle? Watch @NVIDIA Nemotron 3.5 Super VL find a customer record, fill out a support request, and save it with the right priority.
+Summary: NVIDIA AI demonstrated post-training Nemotron 3.5 Super VL for specialized computer-use agents handling browser tasks such as finding records and filling forms. Blog and video guide available for customization.
+Primary link: https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/
+Engagement: likes 279, reposts 24, views 19565
+Also discussed by: none found (searched: Nemotron Super VL computer-use)
 
 == RADAR ==
 
-1. https://x.com/nvidia/status/2127156968091525286
-Category: teaser
-Subject: NVIDIA / GTC DC
-Quote: We’ve taken the latest in AI from San Jose to Berlin, and now we’re heading to Washington, D.C. #NVIDIAGTC DC starts on Tuesday. Who's ready?
-Summary: NVIDIA teases GTC event in Washington DC starting Tuesday, following prior events, with focus on latest AI developments.
-Primary link: none found
-Engagement: likes 264, reposts 38, views 42770
-Also discussed by: @NVIDIAAI — https://x.com/NVIDIAAI/status/2127189105129799817 — 113/8566 — agents focus
+(none)
 
 END OF DIGEST
 </pre>
